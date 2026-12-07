@@ -1,4 +1,8 @@
+🚀 ResumeMatch AI
 
+<div align="center">
+
+    
 ### Your Resume. Your Next Opportunity. Better Matched.
 
 **An intelligent resume analysis tool that helps job seekers understand how well their resumes align with job descriptions.**
